@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";  
 
 export default function useFetch() {
-  const URLAPI = "https://science.nasa.gov/wp-json/wp/v2/apod-basic/?api_key=hgsgYvOtNZFnaj5MPMWTzByj9ynToVpPMex7tTAr";
+  const URLAPI = "https://science.nasa.gov/wp-json/wp/v2/apod-basic/?api_key=tcHF7LCqrfjDBNg7n9C8rdBFppfqDtHFjrCgGdmd";
   const [carga, setCarga] = useState(true);
-  const [data, setData] = useState({}); 
+  const [data, setData] = useState([]); 
 
   useEffect(() => {
     fetch(URLAPI)
@@ -16,5 +16,4 @@ export default function useFetch() {
   return {
     data,
     carga: carga,
-  };
-}
+  }};

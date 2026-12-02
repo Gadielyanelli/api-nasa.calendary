@@ -64,8 +64,9 @@ borderWidth: 1,
 borderColor: '#3d4653',
 },
 explanation: {
-color: '#aeaec7',
-fontSize: 15,
-lineHeight: 24,
+color: '#f8fafc',
+fontSize: 22,
+fontWeight: '700',
+marginBottom: 16,
 },
 });
